@@ -11,10 +11,11 @@
     "check:min-app": "node scripts/check-min-app-version.mjs",
     "audit:bundled": "node scripts/audit-bundled.mjs",
     "build:hebra": "node scripts/build-hebra.mjs",
+    "check:duplicados": "npx --yes git+ssh://git@git.dualhand.com/fodaveg/check-duplicados.git#v0.1.0",
     "lint": "eslint .",
     "test": "vitest run --maxWorkers=1",
     "test:coverage": "vitest run --maxWorkers=1 --coverage",
-    "check": "npm run lint && npm run check:min-app && npm run build && npm run build:hebra && npm run test:coverage"
+    "check": "npm run lint && npm run check:min-app && npm run check:duplicados && npm run build && npm run build:hebra && npm run test:coverage"
   },
   "devDependencies": {
     "@codemirror/autocomplete": "^6.20.3",

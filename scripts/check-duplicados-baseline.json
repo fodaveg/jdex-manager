@@ -1,0 +1,359 @@
+{
+  "version": 1,
+  "duplicatedLines": 96,
+  "cloneCount": 9,
+  "accepted": [],
+  "clones": [
+    {
+      "key": "src/hebra/hebra-styles.css|src/hebra/hebra-styles.css|dce9d4865588ae9a",
+      "files": [
+        "src/hebra/hebra-styles.css",
+        "src/hebra/hebra-styles.css"
+      ],
+      "lines": 6,
+      "hash": "dce9d4865588ae9a",
+      "sketch": [
+        "071d8b1d",
+        "084dc568",
+        "0b71bca4",
+        "138fb3d6",
+        "15afb042",
+        "1b1b8d70",
+        "21ac570b",
+        "222332a3",
+        "2956f575",
+        "33fce15b",
+        "364b28e8",
+        "39c3135d",
+        "3ca61f7d",
+        "40febf69",
+        "430a0f65",
+        "463ab5fc",
+        "48770f3b",
+        "499d6e34",
+        "4d4c706e",
+        "4f8383f0",
+        "55225651",
+        "55de6217",
+        "5a352450",
+        "63ff9d35"
+      ],
+      "where": [
+        "src/hebra/hebra-styles.css:109-114",
+        "src/hebra/hebra-styles.css:169-174"
+      ]
+    },
+    {
+      "key": "src/hebra/jdex-create-view.ts|src/hebra/jdex-create-view.ts|8fad2b5ca02e715e",
+      "files": [
+        "src/hebra/jdex-create-view.ts",
+        "src/hebra/jdex-create-view.ts"
+      ],
+      "lines": 12,
+      "hash": "8fad2b5ca02e715e",
+      "sketch": [
+        "03ceef39",
+        "05ea5609",
+        "06053368",
+        "070ff020",
+        "0ca612a9",
+        "0d1762fb",
+        "13a32f15",
+        "1e70f19a",
+        "22f88672",
+        "23045b82",
+        "23209bc8",
+        "27859708",
+        "278a15fc",
+        "2819d326",
+        "2d0c4926",
+        "2e462bed",
+        "2e50cf42",
+        "2eda263b",
+        "2fc88c90",
+        "3163a985",
+        "36f58b4d",
+        "3bb08ad6",
+        "3c6df4ee",
+        "3e7d4e44"
+      ],
+      "where": [
+        "src/hebra/jdex-create-view.ts:132-143",
+        "src/hebra/jdex-create-view.ts:266-277"
+      ]
+    },
+    {
+      "key": "src/hebra/jdex-create-view.ts|src/hebra/jdex-create-view.ts|8fad2b5ca02e715e#2",
+      "files": [
+        "src/hebra/jdex-create-view.ts",
+        "src/hebra/jdex-create-view.ts"
+      ],
+      "lines": 12,
+      "hash": "8fad2b5ca02e715e",
+      "sketch": [
+        "03ceef39",
+        "05ea5609",
+        "06053368",
+        "070ff020",
+        "0ca612a9",
+        "0d1762fb",
+        "13a32f15",
+        "1e70f19a",
+        "22f88672",
+        "23045b82",
+        "23209bc8",
+        "27859708",
+        "278a15fc",
+        "2819d326",
+        "2d0c4926",
+        "2e462bed",
+        "2e50cf42",
+        "2eda263b",
+        "2fc88c90",
+        "3163a985",
+        "36f58b4d",
+        "3bb08ad6",
+        "3c6df4ee",
+        "3e7d4e44"
+      ],
+      "where": [
+        "src/hebra/jdex-create-view.ts:132-143",
+        "src/hebra/jdex-create-view.ts:369-380"
+      ]
+    },
+    {
+      "key": "src/hebra/jdex-create-view.ts|src/hebra/jdex-create-view.ts|9080dc65806201b9",
+      "files": [
+        "src/hebra/jdex-create-view.ts",
+        "src/hebra/jdex-create-view.ts"
+      ],
+      "lines": 17,
+      "hash": "9080dc65806201b9",
+      "sketch": [
+        "017c8263",
+        "03ceef39",
+        "05ea5609",
+        "06053368",
+        "070ff020",
+        "0c495129",
+        "0ca612a9",
+        "0cc6f936",
+        "0d1762fb",
+        "102e1a7c",
+        "11156a92",
+        "13a32f15",
+        "1e234572",
+        "1e70f19a",
+        "206aa5d3",
+        "2186aa08",
+        "22f88672",
+        "23045b82",
+        "23209bc8",
+        "25ae4034",
+        "27859708",
+        "278a15fc",
+        "2819d326",
+        "2d0c4926"
+      ],
+      "where": [
+        "src/hebra/jdex-create-view.ts:128-144",
+        "src/hebra/jdex-create-view.ts:460-476"
+      ]
+    },
+    {
+      "key": "src/hebra/jdex-create-view.ts|src/hebra/jdex-create-view.ts|f6f4ce428444d0ce",
+      "files": [
+        "src/hebra/jdex-create-view.ts",
+        "src/hebra/jdex-create-view.ts"
+      ],
+      "lines": 11,
+      "hash": "f6f4ce428444d0ce",
+      "sketch": [
+        "0011c819",
+        "01beeb58",
+        "02dbead5",
+        "0414d653",
+        "070ff020",
+        "072e4512",
+        "0978015a",
+        "0c495129",
+        "0ca612a9",
+        "102e1a7c",
+        "11322c44",
+        "1530e88c",
+        "1790e081",
+        "1b37f727",
+        "1dbda7eb",
+        "1fffdfdf",
+        "206aa5d3",
+        "23c20709",
+        "2839ffc0",
+        "283fd4c9",
+        "286d3690",
+        "29211684",
+        "2aada04a",
+        "2c5aa69d"
+      ],
+      "where": [
+        "src/hebra/jdex-create-view.ts:71-81",
+        "src/hebra/jdex-create-view.ts:413-423"
+      ]
+    },
+    {
+      "key": "src/hebra/jdex-normalize-view.ts|src/hebra/jdex-wrap-headers-view.ts|31ee4c369313826e",
+      "files": [
+        "src/hebra/jdex-normalize-view.ts",
+        "src/hebra/jdex-wrap-headers-view.ts"
+      ],
+      "lines": 17,
+      "hash": "31ee4c369313826e",
+      "sketch": [
+        "0002f98d",
+        "0074074d",
+        "01b6a959",
+        "050ab33c",
+        "076d9ad5",
+        "0978015a",
+        "0aa4cd23",
+        "0b9d4952",
+        "10e9a3c7",
+        "13a6a942",
+        "15afb042",
+        "15fcdd50",
+        "17bbb39e",
+        "19bac169",
+        "1ba5b383",
+        "2186aa08",
+        "2700b3a6",
+        "2839ffc0",
+        "29df706d",
+        "2b6020aa",
+        "2eda263b",
+        "2fcba301",
+        "3163a985",
+        "361b1736"
+      ],
+      "where": [
+        "src/hebra/jdex-normalize-view.ts:47-63",
+        "src/hebra/jdex-wrap-headers-view.ts:56-72"
+      ]
+    },
+    {
+      "key": "src/hebra/jdex-normalize-view.ts|src/hebra/jdex-wrap-headers-view.ts|b17fba774750d05b",
+      "files": [
+        "src/hebra/jdex-normalize-view.ts",
+        "src/hebra/jdex-wrap-headers-view.ts"
+      ],
+      "lines": 8,
+      "hash": "b17fba774750d05b",
+      "sketch": [
+        "01b543d6",
+        "03175574",
+        "09b946e0",
+        "0bd5028d",
+        "0c1bde5a",
+        "1050b891",
+        "10fd88f4",
+        "11ab0eab",
+        "21d126b3",
+        "2368d319",
+        "2502487b",
+        "2839ffc0",
+        "297c8eb7",
+        "2a06bfbe",
+        "308db2b4",
+        "329731e7",
+        "33f34e1f",
+        "34a7cf6e",
+        "34ad0787",
+        "3a103574",
+        "3ab3988e",
+        "3b326734",
+        "3bd05228",
+        "3fa03143"
+      ],
+      "where": [
+        "src/hebra/jdex-normalize-view.ts:33-40",
+        "src/hebra/jdex-wrap-headers-view.ts:42-49"
+      ]
+    },
+    {
+      "key": "src/jd/create-id.ts|src/jd/move-into-id.ts|fdd309a62271f314",
+      "files": [
+        "src/jd/create-id.ts",
+        "src/jd/move-into-id.ts"
+      ],
+      "lines": 7,
+      "hash": "fdd309a62271f314",
+      "sketch": [
+        "00663cce",
+        "05ad27c6",
+        "0631b752",
+        "0b98fd56",
+        "0be8ef58",
+        "0df5e80b",
+        "0eb9cb72",
+        "11ceb74f",
+        "168fc4ac",
+        "16c7fc9c",
+        "172ccbeb",
+        "17ed9227",
+        "1869f61e",
+        "1bdbe050",
+        "1c8eed5d",
+        "1f390603",
+        "206aa5d3",
+        "20d6cf4e",
+        "22c27b45",
+        "267e1788",
+        "2a3b3aa9",
+        "2c32bd6a",
+        "2d868d7b",
+        "3319b784"
+      ],
+      "where": [
+        "src/jd/create-id.ts:387-393",
+        "src/jd/move-into-id.ts:275-281"
+      ]
+    },
+    {
+      "key": "src/main.ts|src/main.ts|0ad553083b246d48",
+      "files": [
+        "src/main.ts",
+        "src/main.ts"
+      ],
+      "lines": 6,
+      "hash": "0ad553083b246d48",
+      "sketch": [
+        "070ff020",
+        "0afe0000",
+        "0b682200",
+        "0ca612a9",
+        "15afb042",
+        "1728a39e",
+        "1bc676b0",
+        "1fec785f",
+        "20f243b2",
+        "257701f0",
+        "283fd4c9",
+        "328068ef",
+        "34e4ba27",
+        "34ecfb20",
+        "3557c0c5",
+        "36aa67fa",
+        "36ff8f3c",
+        "3902723c",
+        "3a103574",
+        "3ea00ec2",
+        "41f4af57",
+        "47a80646",
+        "4ad954c2",
+        "4b4ba99b"
+      ],
+      "where": [
+        "src/main.ts:1108-1113",
+        "src/main.ts:1134-1139"
+      ]
+    }
+  ]
+}
