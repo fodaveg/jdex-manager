@@ -96,20 +96,24 @@ export async function resolveJdexTemplate(
   return BUILTIN_TEMPLATES[type];
 }
 
+/** La clave de unicidad que usa la biblioteca de Hebra para nombres de carpeta. */
+function folderNameKey(name: string): string {
+  return name.normalize('NFC').trim().toLowerCase();
+}
+
 function findChildFolder(
   folders: readonly PluginFolder[],
   parentId: string,
   name: string
 ): { id: string } | undefined {
-  const wanted = name.trim().toLowerCase();
+  const wanted = folderNameKey(name);
   return folders.find(
-    (folder) => folder.parentId === parentId && folder.name.trim().toLowerCase() === wanted
+    (folder) => folder.parentId === parentId && folderNameKey(folder.name) === wanted
   );
 }
 
 /** Crea (si falta) la carpeta `name` dentro de `parentId`; reutiliza la que ya exista
- *  con ese nombre (mismo criterio de comparación que `folder-path.ts`: sin distinguir
- *  mayúsculas). Nunca la sobrescribe: solo asegura que existe. */
+ *  con ese nombre según el criterio de unicidad de la biblioteca de Hebra. */
 export async function ensureJdexFolder(
   library: Pick<JdexCreateLibrary, 'folderCreate' | 'foldersList'>,
   parentId: string,

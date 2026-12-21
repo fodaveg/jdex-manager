@@ -8,6 +8,7 @@ import {
   createJdexChild,
   createJdexHeader,
   createJdexId,
+  ensureJdexFolder,
   resolveJdexTemplate
 } from '../../src/hebra/jdex-create-write';
 import type { JdexLibraryWalk, JdexNoteRef } from '../../src/hebra/library-index';
@@ -87,6 +88,17 @@ function buildWalkAndIndex(extraNoteRefs: JdexNoteRef[] = []) {
 function baseSettings(overrides: Partial<JdexManagerSettings> = {}): JdexManagerSettings {
   return { ...DEFAULT_SETTINGS, jdexFolder: JDEX_FOLDER_PATH, systemRoot: '', ...overrides };
 }
+
+describe('ensureJdexFolder', () => {
+  it('reutiliza una carpeta hermana con el mismo nombre en otra forma Unicode', async () => {
+    const library = new FakeJdexVault();
+    const folder = { id: 'existing', parentId: 'root', name: 'Música', createdAt: 0, updatedAt: 0 };
+    library.seedFolder(folder);
+
+    await expect(ensureJdexFolder(library, 'root', ' MÚSICA '.normalize('NFD'))).resolves.toBe(folder.id);
+    expect(await library.foldersList()).toEqual([folder]);
+  });
+});
 
 describe('createJdexId', () => {
   it('crea el patrón propio de la categoría, incluyendo rutas anidadas, cuando se selecciona', async () => {
